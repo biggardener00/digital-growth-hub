@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://biggardener00.github.io/digital-growth-hub/sitemap.xml
